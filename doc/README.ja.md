@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/agenvoy/skill-log-optimize/releases"><img src="https://img.shields.io/github/v/tag/agenvoy/skill-log-optimize?include_prereleases&style=for-the-badge" alt="Version"></a>
 <a href="../LICENSE"><img src="https://img.shields.io/github/license/agenvoy/skill-log-optimize?include_prereleases&style=for-the-badge" alt="License"></a>
 </p>
 
